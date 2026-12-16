@@ -1,7 +1,7 @@
 # Dala Eats: a food ordering system
 
 Final project for Data-Intensive Application Development.
-Team: _name 1_, _name 2_
+Team: Danil Ilachshuk, Alimhan Zhambulov
 
 A customer picks dishes, the order is paid, cooked and delivered, and the status changes live on the
 screen. Behind it are six services that share no tables and talk through Kafka.
