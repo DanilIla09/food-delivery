@@ -1,0 +1,67 @@
+{
+  "1": {
+    "type": "OrderCreated",
+    "version": 1,
+    "file": "OrderCreated.v1.avsc"
+  },
+  "2": {
+    "type": "OrderCreated",
+    "version": 2,
+    "file": "OrderCreated.v2.avsc"
+  },
+  "3": {
+    "type": "OrderCancelRequested",
+    "version": 1,
+    "file": "OrderCancelRequested.v1.avsc"
+  },
+  "4": {
+    "type": "PaymentCompleted",
+    "version": 1,
+    "file": "PaymentCompleted.v1.avsc"
+  },
+  "5": {
+    "type": "PaymentFailed",
+    "version": 1,
+    "file": "PaymentFailed.v1.avsc"
+  },
+  "6": {
+    "type": "PaymentRefunded",
+    "version": 1,
+    "file": "PaymentRefunded.v1.avsc"
+  },
+  "7": {
+    "type": "StockReserved",
+    "version": 1,
+    "file": "StockReserved.v1.avsc"
+  },
+  "8": {
+    "type": "StockRejected",
+    "version": 1,
+    "file": "StockRejected.v1.avsc"
+  },
+  "9": {
+    "type": "TicketCancelled",
+    "version": 1,
+    "file": "TicketCancelled.v1.avsc"
+  },
+  "10": {
+    "type": "CancelRejected",
+    "version": 1,
+    "file": "CancelRejected.v1.avsc"
+  },
+  "11": {
+    "type": "OrderReady",
+    "version": 1,
+    "file": "OrderReady.v1.avsc"
+  },
+  "12": {
+    "type": "CourierAssigned",
+    "version": 1,
+    "file": "CourierAssigned.v1.avsc"
+  },
+  "13": {
+    "type": "OrderDelivered",
+    "version": 1,
+    "file": "OrderDelivered.v1.avsc"
+  }
+}

@@ -1,0 +1,208 @@
+[
+  {
+    "_id": "burger-lab",
+    "name": "Burger Lab",
+    "cuisine": "Burgers",
+    "emoji": "🍔",
+    "rating": 4.7,
+    "address": "Abay Ave 10",
+    "menu": [
+      {
+        "dish_id": "burger-lab.classic",
+        "name": "Classic Burger",
+        "price": 2200,
+        "tags": [
+          "beef"
+        ]
+      },
+      {
+        "dish_id": "burger-lab.double",
+        "name": "Double Cheeseburger",
+        "price": 3100,
+        "tags": [
+          "beef",
+          "cheese"
+        ]
+      },
+      {
+        "dish_id": "burger-lab.fries",
+        "name": "French Fries",
+        "price": 900,
+        "tags": [
+          "vegan"
+        ]
+      },
+      {
+        "dish_id": "burger-lab.cola",
+        "name": "Cola 0.5",
+        "price": 600,
+        "tags": [
+          "drink"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "pizza-nova",
+    "name": "Pizza Nova",
+    "cuisine": "Pizza",
+    "emoji": "🍕",
+    "rating": 4.6,
+    "address": "Satpayev St 22",
+    "menu": [
+      {
+        "dish_id": "pizza-nova.margherita",
+        "name": "Margherita",
+        "price": 2900,
+        "tags": [
+          "vegetarian"
+        ]
+      },
+      {
+        "dish_id": "pizza-nova.pepperoni",
+        "name": "Pepperoni",
+        "price": 3600,
+        "tags": [
+          "spicy"
+        ]
+      },
+      {
+        "dish_id": "pizza-nova.four-cheese",
+        "name": "Four Cheese",
+        "price": 3900,
+        "tags": [
+          "vegetarian",
+          "cheese"
+        ]
+      },
+      {
+        "dish_id": "pizza-nova.lemonade",
+        "name": "Lemonade",
+        "price": 800,
+        "tags": [
+          "drink"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "sushi-go",
+    "name": "Sushi Go",
+    "cuisine": "Japanese",
+    "emoji": "🍣",
+    "rating": 4.8,
+    "address": "Dostyk Ave 5",
+    "menu": [
+      {
+        "dish_id": "sushi-go.philadelphia",
+        "name": "Philadelphia Roll",
+        "price": 3400,
+        "tags": [
+          "fish"
+        ]
+      },
+      {
+        "dish_id": "sushi-go.california",
+        "name": "California Roll",
+        "price": 2900,
+        "tags": [
+          "fish"
+        ]
+      },
+      {
+        "dish_id": "sushi-go.miso",
+        "name": "Miso Soup",
+        "price": 1300,
+        "tags": [
+          "vegetarian"
+        ]
+      },
+      {
+        "dish_id": "sushi-go.chef-special",
+        "name": "Chef's Special (last one!)",
+        "price": 7900,
+        "tags": [
+          "fish",
+          "limited"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "steppe",
+    "name": "Steppe Kitchen",
+    "cuisine": "Kazakh",
+    "emoji": "🥟",
+    "rating": 4.9,
+    "address": "Nazarbayev Ave 77",
+    "menu": [
+      {
+        "dish_id": "steppe.beshbarmak",
+        "name": "Beshbarmak",
+        "price": 4500,
+        "tags": [
+          "beef"
+        ]
+      },
+      {
+        "dish_id": "steppe.manty",
+        "name": "Manty, 5 pcs",
+        "price": 2400,
+        "tags": [
+          "beef"
+        ]
+      },
+      {
+        "dish_id": "steppe.baursak",
+        "name": "Baursak",
+        "price": 700,
+        "tags": [
+          "vegetarian"
+        ]
+      },
+      {
+        "dish_id": "steppe.tea",
+        "name": "Tea with Milk",
+        "price": 500,
+        "tags": [
+          "drink"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "green-bowl",
+    "name": "Green Bowl",
+    "cuisine": "Healthy",
+    "emoji": "🥗",
+    "rating": 4.5,
+    "address": "Al-Farabi Ave 19",
+    "menu": [
+      {
+        "dish_id": "green-bowl.caesar",
+        "name": "Caesar Salad",
+        "price": 2300,
+        "tags": [
+          "chicken"
+        ]
+      },
+      {
+        "dish_id": "green-bowl.falafel",
+        "name": "Falafel Bowl",
+        "price": 2600,
+        "tags": [
+          "vegan"
+        ]
+      },
+      {
+        "dish_id": "green-bowl.smoothie",
+        "name": "Berry Smoothie",
+        "price": 1400,
+        "tags": [
+          "drink",
+          "vegan"
+        ]
+      }
+    ]
+  }
+]

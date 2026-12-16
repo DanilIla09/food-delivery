@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dala Eats</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥟</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong class="logo">Dala Eats</strong>
+  <nav>
+    <button data-tab="shop" class="on">Order food</button>
+    <button data-tab="system">System</button>
+  </nav>
+  <div class="account">
+    <label>Customer
+      <select id="customer"><option>alice</option><option>dana</option><option>poor-carl</option></select>
+    </label>
+    <span id="balance" class="num"></span>
+    <button id="topup" class="quiet">+10 000 ₸</button>
+  </div>
+</header>
+
+<main id="shop">
+  <section>
+    <h2>Restaurants</h2>
+    <div id="restaurants"></div>
+  </section>
+  <aside>
+    <form id="cart">
+      <h2>Your order</h2>
+      <div id="cart-items"></div>
+      <label>Address <input name="address" value="Abay Ave 1, apt 5" required minlength="3"></label>
+      <label>Comment <input name="comment" placeholder="Door code, no onions…" maxlength="300"></label>
+      <button class="primary" id="submit" disabled>Place order</button>
+      <p id="message" role="status"></p>
+    </form>
+    <h2>My orders</h2>
+    <div id="orders"></div>
+  </aside>
+</main>
+
+<main id="system" hidden>
+  <section>
+    <h2>Order database <small>2 shards, each with a streaming replica</small></h2>
+    <div id="shards" class="grid"></div>
+    <h2>Kafka <small>leader of each partition; copies in sync below</small></h2>
+    <div id="kafka"></div>
+    <h2>Dead letters <small>messages no consumer could process</small></h2>
+    <div id="dead"></div>
+  </section>
+  <aside>
+    <h2>Totals <small>built from events only</small></h2>
+    <div id="stats"></div>
+    <h2>Live events</h2>
+    <div id="events"></div>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

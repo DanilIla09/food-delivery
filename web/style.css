@@ -1,0 +1,55 @@
+:root { --bg:#f6f7f4; --card:#fff; --ink:#1d2320; --dim:#68736d; --line:#dfe4df; --green:#1c7a4f; --soft:#e4f1e9; --red:#b3372c; --amber:#96630a; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui,sans-serif }
+button,input,select { font:inherit; color:inherit }
+button { cursor:pointer; border:1px solid var(--line); background:var(--card); border-radius:8px; padding:6px 12px }
+button:hover:not(:disabled) { border-color:var(--green) }
+button:disabled { opacity:.5; cursor:default }
+:focus-visible { outline:2px solid var(--green); outline-offset:2px }
+.primary { background:var(--green); color:#fff; border-color:var(--green); width:100%; padding:10px; font-weight:600 }
+#topup { white-space:nowrap }
+.num { white-space:nowrap; font-variant-numeric:tabular-nums }
+header { display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; padding:12px 24px; background:var(--card); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:1 }
+.logo { font-size:19px; color:var(--green) }
+nav { display:flex; gap:4px }
+nav button { border-color:transparent }
+nav .on { background:var(--soft); color:var(--green); font-weight:600 }
+.account { margin-left:auto; display:flex; gap:12px; align-items:center }
+.account label { color:var(--dim) }
+select,input { border:1px solid var(--line); border-radius:8px; padding:7px 10px; background:var(--card) }
+main { display:grid; grid-template-columns:minmax(0,1fr) 400px; gap:32px; max-width:1240px; margin:0 auto; padding:24px }
+main[hidden] { display:none }
+h2 { font-size:17px; margin:0 0 12px }
+h2:not(:first-child) { margin-top:28px }
+h2 small { font-weight:400; color:var(--dim); font-size:13px; margin-left:6px }
+.card,form { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:12px }
+.row { display:flex; justify-content:space-between; gap:12px; align-items:center }
+.dim { color:var(--dim); font-size:13px }
+.dish { padding:8px 0; border-top:1px solid var(--line) }
+.dish:first-of-type { margin-top:10px }
+.dish .right { display:flex; gap:12px; align-items:center; white-space:nowrap }
+form label { display:block; margin:10px 0; color:var(--dim); font-size:13px }
+form input { width:100%; color:var(--ink); font-size:15px }
+#message { margin:8px 0 0; min-height:1.4em; color:var(--red) }
+#message.ok { color:var(--green) }
+.steps { display:flex; gap:4px; margin:10px 0 6px }
+.steps i { flex:1; height:5px; border-radius:3px; background:var(--line) }
+.steps i.done { background:var(--green) }
+.bad .steps i { background:#eccfcb }
+.status { font-weight:600; color:var(--green) }
+.bad .status { color:var(--red) }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px }
+.node { display:flex; justify-content:space-between; padding:7px 0; border-top:1px solid var(--line) }
+.tag { border-radius:6px; padding:1px 8px; font-size:13px; background:var(--line) }
+.tag.primary-role { background:var(--green); color:#fff }
+.tag.replica { background:var(--soft); color:var(--green) }
+.tag.down { background:var(--red); color:#fff }
+.scroll { overflow-x:auto }
+table { border-collapse:collapse; width:100% }
+th,td { text-align:left; white-space:nowrap; padding:7px 10px; border-top:1px solid var(--line); font-variant-numeric:tabular-nums }
+th { color:var(--dim); font-weight:400; font-size:13px; border:0 }
+td.warn { background:#fbf0da; color:var(--amber) }
+.event { padding:7px 0; border-top:1px solid var(--line); font-size:13px }
+.event b { font-size:14px }
+code { font:12px ui-monospace,monospace }
+@media (max-width:900px) { main { grid-template-columns:minmax(0,1fr); padding:16px } .account { margin-left:0 } }

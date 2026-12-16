@@ -1,0 +1,36 @@
+{
+  "type": "record",
+  "name": "CourierAssigned",
+  "namespace": "food.events",
+  "fields": [
+    {
+      "name": "event_id",
+      "type": "string",
+      "doc": "UUID, used for deduplication"
+    },
+    {
+      "name": "occurred_at",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      }
+    },
+    {
+      "name": "order_id",
+      "type": "string",
+      "doc": "UUID, Kafka partition key"
+    },
+    {
+      "name": "customer_id",
+      "type": "string"
+    },
+    {
+      "name": "courier_id",
+      "type": "int"
+    },
+    {
+      "name": "courier_name",
+      "type": "string"
+    }
+  ]
+}
