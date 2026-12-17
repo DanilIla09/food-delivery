@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1010" font-family="Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 54 1600 956" font-family="Helvetica,Arial,sans-serif">
 <defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6660"/></marker><marker id="g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c7a4f"/></marker><marker id="o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d9622b"/></marker></defs>
 <rect width="1600" height="1010" fill="#f6f4ec"/>
-<rect x="0" y="0" width="1600" height="104" rx="0" fill="#12472f" stroke="none" stroke-width="1.5"/>
-<text x="50" y="50" font-size="34" font-weight="700" fill="#fff" text-anchor="start">Dala Eats</text>
-<text x="50" y="82" font-size="19" font-weight="400" fill="#cfe5d8" text-anchor="start">The journey of one order through six services</text>
+<text x="50" y="108" font-size="26" font-weight="700" fill="#1d2320" text-anchor="start">Food ordering system: architecture</text>
 <rect x="50" y="140" width="200" height="90" rx="16" fill="#fff" stroke="#cfd6cf" stroke-width="1.5"/>
 <text x="150.0" y="184" font-size="24" font-weight="700" fill="#1d2320" text-anchor="middle">Customer</text>
 <text x="150.0" y="214" font-size="16" font-weight="400" fill="#5b6660" text-anchor="middle">web page</text>
